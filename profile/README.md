@@ -1,4 +1,4 @@
-# MANARA Lab — UM6P College of Computing
+# MANARA Lab · UM6P College of Computing
 **Multimodal AI, Networks, Analytics, Recommender Systems & Augmented Sensing Laboratory**  
 University Mohammed VI Polytechnic (UM6P) · College of Computing · Benguerir, Morocco
 
@@ -10,9 +10,6 @@ systems** at the intersection of AI, cybersecurity, speech processing, and healt
 research spans algorithmic foundations and real-world deployable systems, bridging AI methods
 with networked and physical system constraints. We place a strong emphasis on open and
 reproducible science.
-
-**Principal Investigator:** [Prof. Youssef Iraqi](https://dr-youssef-iraqi.github.io) · [Google Scholar](https://scholar.google.com/citations?user=0LdsuWgAAAAJ&hl=en)  
-Senior Member IEEE · ACM Member · Associate Professor, College of Computing, UM6P
 
 ---
 
@@ -36,8 +33,8 @@ Our repos are organized by research axis. Each publication-linked repo includes:
 - 📊 Datasets or links to data
 - 📜 Open-source license
 
-📚 **[Full Publication List](https://github.com/MANARA-Lab-UM6P/publications)** — all MANARA
-Lab journal articles, conference papers, and patents (2021–present).
+📚 **[Full Publication List](https://github.com/MANARA-Lab-UM6P/publications)**: MANARA Lab journal articles,
+conference papers, abstracts, and patents (2021-present).
 
 ---
 
@@ -46,12 +43,12 @@ Lab journal articles, conference papers, and patents (2021–present).
 **Principal Investigator:** [Prof. Youssef Iraqi](https://dr-youssef-iraqi.github.io) · [Google Scholar](https://scholar.google.com/citations?user=0LdsuWgAAAAJ&hl=en)  
 Senior Member IEEE · ACM Member · Associate Professor, College of Computing, UM6P
 
-**Associated Faculty:** Prof. Loubna Mekouar  
+**Associated Faculty:** Dr. Loubna Mekouar  
 Assistant Professor, College of Computing, UM6P · Trust management, recommender systems,
 federated learning, and mobile crowdsensing
 
 **PhD Students:** Abderrafi Abdeddine · Yassin Terraf · Imane Akdim · Abdelghafour Aboukacem ·
-Yasser El-Jarida · Ayoub El-Khouzari · Youness Soussou · Nawfal Abbassi
+Yasser El Jarida · Nawfal Abbassi · Ayoub Elkhouzari · Youness Soussou · Abderrahim Lahssini
 
 ---
 
@@ -59,23 +56,23 @@ Yasser El-Jarida · Ayoub El-Khouzari · Youness Soussou · Nawfal Abbassi
 
 | Name | Role | Period | Current Position |
 |------|------|--------|-----------------|
-| Mourad Bahani | Postdoctoral Researcher — AI for Healthcare | 2025–2026 | Assistant Professor, Faculty of Sciences, Mohammed V University, Rabat, Morocco |
-| Abla Bedoui | Postdoctoral Researcher — Resource Management in NOMA Networks | 2023 | Research Scientist, Long Island University, New York, USA |
+| Mourad Bahani | Postdoctoral Researcher: AI for Healthcare | 2025–2026 | Assistant Professor, Faculty of Sciences, Mohammed V University, Rabat, Morocco |
+| Abla Bedoui | Postdoctoral Researcher: Resource Management in NOMA Networks | 2023 | Research Scientist, Long Island University, New York, USA |
 
 ---
 
 ## 🤝 Collaborations & Funding
-- 🏭 OCP Group — SmartAI-Sort: AI-Based Real-Time Prediction and Adaptive Sorting
-- 🇬🇧 British Council — Strengthening Climate Resilience in Morocco (with Cardiff Met)
-- 🇩🇪 Erasmus+ KA171 — Mobility Program with Ruhr University Bochum
-- 🇪🇸 UPC-UM6P — LCARS: Leveraging Clustering to Advance Recommender Systems
-- 🏴󠁧󠁢󠁷󠁬󠁳󠁥 Wales Innovation Network — IntelliCAV: Intelligent Security for Connected and
-Autonomous Vehicles
+- 🇬🇧 British Council: Strengthening Climate Resilience in Morocco (with Cardiff Met)
+- 🇩🇪 Erasmus+ KA171: Mobility Program with Ruhr University Bochum
+- 🇫🇷 Université Paris Cité and UM6P: LCARS (Leveraging Clustering to Advance Recommender Systems)
+- 🏢 Henceforth: Ph.D. student grant, AI-Based Robust Speaker Identification under Challenging Acoustic Environments
+- 🏴󠁧󠁢󠁷󠁬󠁳󠁥 Wales Innovation Network: IntelliCAV (Intelligent Security for Connected and
+Autonomous Vehicles)
 
 ---
 
 ## 📬 Contact
 📧 Youssef.Iraqi@um6p.ma  
-🌐 [College of Computing — UM6P](https://cc.um6p.ma)  
+🌐 [College of Computing, UM6P](https://cc.um6p.ma)  
 💼 [MANARA Lab on LinkedIn](https://www.linkedin.com/company/manara-lab-um6p)  
 📍 Benguerir, Morocco
